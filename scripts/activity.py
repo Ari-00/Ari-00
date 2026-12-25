@@ -41,6 +41,7 @@ assert len(days) >= 360 and languages
 counts = [n for _, _, n in days]
 colors = ["#4bd8fb", "#839bff", "#c29cff", "#64e8bf", "#f9be7a"]
 assets = Path("assets")
+assets.mkdir(exist_ok=True)
 
 def text(x, y, label, size=20, fill="#b6c8e7", weight=400):
     return (f'<text x="{x}" y="{y}" fill="{fill}" font-size="{size}" '
