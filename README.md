@@ -1,6 +1,7 @@
-<img src="assets/horizon.svg" width="100%" alt="Arindam Majhi — Software Developer. I build web apps and APIs.">
+<a href="https://arindam-majhi.vercel.app"><img src="assets/horizon.svg" width="100%" alt="Arindam Majhi — Software Developer. I build web apps and APIs."></a>
 
 <p align="center">
+  <a href="https://arindam-majhi.vercel.app"><img src="assets/portfolio.svg" height="27" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/arindam-majhi-1b7968290"><img src="assets/linkedin.svg" height="27" alt="LinkedIn"></a>
   <a href="https://leetcode.com/u/JoblessArii/"><img src="assets/leetcode.svg" height="27" alt="LeetCode"></a>
   <a href="https://www.geeksforgeeks.org/profile/arindammab03u?tab=activity"><img src="assets/gfg.svg" height="27" alt="GeeksforGeeks"></a>
