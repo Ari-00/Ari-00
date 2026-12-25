@@ -1,9 +1,9 @@
 <img src="assets/horizon.svg" width="100%" alt="Arindam Majhi — Software Developer. I build web apps and APIs.">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arindam-majhi-1b7968290"><img src="assets/linkedin.svg" height="34" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/JoblessArii/"><img src="assets/leetcode.svg" height="34" alt="LeetCode"></a>
-  <a href="https://www.geeksforgeeks.org/profile/arindammab03u?tab=activity"><img src="assets/gfg.svg" height="34" alt="GeeksforGeeks"></a>
+  <a href="https://www.linkedin.com/in/arindam-majhi-1b7968290"><img src="assets/linkedin.svg" height="27" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/JoblessArii/"><img src="assets/leetcode.svg" height="27" alt="LeetCode"></a>
+  <a href="https://www.geeksforgeeks.org/profile/arindammab03u?tab=activity"><img src="assets/gfg.svg" height="27" alt="GeeksforGeeks"></a>
 </p>
 
 I like building software that helps people make decisions. In **AegisAI**, a reviewer can trace a finding back to the exact contract clause. In **ResolveX**, an engineer can see which ticket needs attention next.
@@ -36,7 +36,7 @@ Follow a support request from intake to resolution. Route tickets to engineers, 
 <td>
 <h3>MedLocker</h3>
 Store documents and share a single PDF with an approved doctor using a 15-minute PIN. Use sample files only.
-<p><strong>Service update</strong> · <a href="https://github.com/Ari-00/MedLocker/pull/1">Database recovery pending</a>. Sign-in is unavailable.</p>
+<p><a href="https://github.com/Ari-00/MedLocker/pull/1">Check database availability</a> before signing in.</p>
 <p><code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>MinIO</code></p>
 <a href="https://medlocker.onrender.com/"><img src="assets/open.svg" height="30" alt="Website"></a>
 <a href="https://github.com/Ari-00/MedLocker"><img src="assets/code.svg" height="30" alt="Source code"></a>
@@ -47,7 +47,7 @@ Store documents and share a single PDF with an approved doctor using a 15-minute
 ## Tools I use
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,py,ts,js,spring,fastapi,react,nextjs,postgres,docker,git,githubactions&amp;theme=light&amp;perline=6">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cts%2Cjs%2Cspring%2Cfastapi%2Creact%2Cnextjs%2Cpostgres%2Cdocker%2Cgit%2Cgithubactions&amp;theme=light&amp;perline=6">
   <img src="https://skillicons.dev/icons?i=java,py,ts,js,spring,fastapi,react,nextjs,postgres,docker,git,githubactions&amp;theme=dark&amp;perline=6" alt="Java, Python, TypeScript, JavaScript, Spring, FastAPI, React, Next.js, PostgreSQL, Docker, Git and GitHub Actions" width="372">
 </picture>
 
